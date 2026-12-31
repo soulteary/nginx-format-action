@@ -7,8 +7,12 @@ const path = require('node:path');
 const { spawnSync } = require('node:child_process');
 
 const FORMATTER_REPOSITORY = 'soulteary/nginx-formatter';
-const DEFAULT_VERSION = 'v2.6.3';
+const DEFAULT_VERSION = 'v2.6.6';
 const PINNED_CHECKSUMS = Object.freeze({
+  'v2.6.6/darwin-amd64': '7f55fc55cf17e795b042ed76ad0095fcd3db512a074a758e5ef37c555249032a',
+  'v2.6.6/darwin-arm64': '07f741be9984bfe4caa9c57470dcd105d79d4b1306f8d580214e19c9120c5222',
+  'v2.6.6/linux-amd64': 'e0703e097b01b62468ef43e7cf78473a9b6e96293ac4da357f27daef0a833fdd',
+  'v2.6.6/linux-arm64': 'd2b52a9db594a176ac05a58ab063c46bd41925bc3be375b61a9e7e10707bc70b',
   'v2.6.3/darwin-amd64': '3538e8d1d9d0803ca7d5d306555a0dafac0f9562fb4670ea5bb5fc2ccaf22a1e',
   'v2.6.3/darwin-arm64': '9c4817c57e0c51a30f236201acf448428ecf220eb23f6b0a854c9a95b46104c9',
   'v2.6.3/linux-amd64': 'dead22abe88c36c41f95937d1ae4f4c270de77473d3eb7dc15f9796844a38b27',

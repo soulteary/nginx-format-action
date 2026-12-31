@@ -2,6 +2,10 @@
 
 ## [Unreleased]
 
+## [1.1.2] - 2027-01-01
+
+Use Nginx Formatter v2.6.6 by default. Pin its four runner archive digests and retain the checksums for explicit older versions. Run CI and release validation on Bun 1.5.0.
+
 ## [1.1.1] - 2026-11-26
 
 Update the default Nginx Formatter from v2.6.1 to the already published v2.6.3.
